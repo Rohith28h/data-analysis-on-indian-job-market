@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indian Job Market Analytics Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <div class="brandText">
+          <div class="title">Job Market Analytics</div>
+          <div class="subtitle">PowerBI-style interactive dashboard</div>
+        </div>
+      </div>
+
+      <div class="topControls">
+        <div class="control">
+          <label for="citySelect">City</label>
+          <select id="citySelect" class="select"></select>
+        </div>
+        <div class="control">
+          <label for="roleSearch">Role search</label>
+          <input id="roleSearch" class="input" type="text" placeholder="e.g., Data Scientist" />
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="kpis" aria-label="KPIs">
+        <div class="kpi" data-kpi="total_jobs">
+          <div class="kpiLabel">Total Jobs</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">All postings captured</div>
+        </div>
+        <div class="kpi" data-kpi="companies">
+          <div class="kpiLabel">Companies</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">Unique employers</div>
+        </div>
+        <div class="kpi" data-kpi="cities">
+          <div class="kpiLabel">Cities</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">Geographic coverage</div>
+        </div>
+        <div class="kpi" data-kpi="avg_salary">
+          <div class="kpiLabel">Avg Salary (LPA)</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">Mean across roles</div>
+        </div>
+        <div class="kpi" data-kpi="max_salary">
+          <div class="kpiLabel">Max Salary (LPA)</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">Peak compensation</div>
+        </div>
+        <div class="kpi" data-kpi="roles">
+          <div class="kpiLabel">Roles</div>
+          <div class="kpiValue">—</div>
+          <div class="kpiHint">Distinct job families</div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card span2" id="topSkillsCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Top Skills</div>
+              <div class="cardSubtitle">Demand + average salary</div>
+            </div>
+            <div class="pill">Top 25</div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="topSkillsChart"></canvas>
+            </div>
+            <div class="miniLegend" id="topSkillsLegend"></div>
+          </div>
+        </div>
+
+        <div class="card" id="roleDistCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Role Distribution</div>
+              <div class="cardSubtitle">By job count</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="roleDistChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="cityDemandCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">City Demand</div>
+              <div class="cardSubtitle">Total jobs (and avg salary)</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="cityDemandChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="workModeCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Work Mode</div>
+              <div class="cardSubtitle">Hybrid vs On-site vs Remote</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="workModeChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card span2" id="postingTrendCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Posting Trend</div>
+              <div class="cardSubtitle">Jobs posted per month</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="postingTrendChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="salaryDistCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Salary Distribution</div>
+              <div class="cardSubtitle">Histogram by LPA range</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="salaryDistChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="expSalaryCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Experience vs Salary</div>
+              <div class="cardSubtitle">Bands (Avg Salary)</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="expSalaryChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card span2" id="salaryHeatmapCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Salary Heatmap</div>
+              <div class="cardSubtitle">Role × Company Tier (Avg Salary)</div>
+            </div>
+            <div class="pill" id="heatmapHint">Colored by salary</div>
+          </div>
+          <div class="cardBody">
+            <div class="tableWrap" id="salaryHeatmapTable"></div>
+          </div>
+        </div>
+
+        <div class="card" id="tierSalaryCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Tier Salary Comparison</div>
+              <div class="cardSubtitle">Avg + range per tier</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="chartWrap">
+              <canvas id="tierSalaryChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="cityTopSkillsCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Top Skills in Selected City</div>
+              <div class="cardSubtitle" id="cityTopSkillsSubtitle">—</div>
+            </div>
+          </div>
+          <div class="cardBody">
+            <div class="table" id="cityTopSkillsTable"></div>
+          </div>
+        </div>
+
+        <div class="card span2" id="cooccurrenceCard">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">Skill Co-occurrence</div>
+              <div class="cardSubtitle">Most frequently appearing pairs</div>
+            </div>
+            <div class="pill">Top 30</div>
+          </div>
+          <div class="cardBody">
+            <div class="coocGrid" id="coocGrid"></div>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="footer">
+        <div class="muted">Data source: <span class="code">data/analytics.json</span></div>
+        <div class="muted">Tip: If charts don’t load due to browser restrictions when opened via file://, use a local server.</div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1819 @@
+{
+  "kpis": {
+    "total_jobs": 50000,
+    "companies": 53,
+    "cities": 14,
+    "avg_salary": 25.7,
+    "max_salary": 223.7,
+    "roles": 14
+  },
+  "top_skills": [
+    {
+      "skill": "Python",
+      "total_jobs": 22176,
+      "avg_salary": 24.2,
+      "cities_present": 14
+    },
+    {
+      "skill": "SQL",
+      "total_jobs": 18904,
+      "avg_salary": 24.0,
+      "cities_present": 14
+    },
+    {
+      "skill": "Docker",
+      "total_jobs": 14252,
+      "avg_salary": 28.4,
+      "cities_present": 14
+    },
+    {
+      "skill": "REST APIs",
+      "total_jobs": 9543,
+      "avg_salary": 24.0,
+      "cities_present": 14
+    },
+    {
+      "skill": "Agile",
+      "total_jobs": 9208,
+      "avg_salary": 24.7,
+      "cities_present": 14
+    },
+    {
+      "skill": "AWS",
+      "total_jobs": 7429,
+      "avg_salary": 32.6,
+      "cities_present": 14
+    },
+    {
+      "skill": "Java",
+      "total_jobs": 6777,
+      "avg_salary": 24.1,
+      "cities_present": 14
+    },
+    {
+      "skill": "Spring Boot",
+      "total_jobs": 6739,
+      "avg_salary": 23.9,
+      "cities_present": 14
+    },
+    {
+      "skill": "Microservices",
+      "total_jobs": 5636,
+      "avg_salary": 30.7,
+      "cities_present": 14
+    },
+    {
+      "skill": "Figma",
+      "total_jobs": 5615,
+      "avg_salary": 25.1,
+      "cities_present": 14
+    },
+    {
+      "skill": "TypeScript",
+      "total_jobs": 5171,
+      "avg_salary": 22.1,
+      "cities_present": 14
+    },
+    {
+      "skill": "JavaScript",
+      "total_jobs": 5135,
+      "avg_salary": 22.1,
+      "cities_present": 14
+    },
+    {
+      "skill": "React",
+      "total_jobs": 5126,
+      "avg_salary": 22.2,
+      "cities_present": 14
+    },
+    {
+      "skill": "Node.js",
+      "total_jobs": 5106,
+      "avg_salary": 23.5,
+      "cities_present": 14
+    },
+    {
+      "skill": "MongoDB",
+      "total_jobs": 5072,
+      "avg_salary": 23.2,
+      "cities_present": 14
+    },
+    {
+      "skill": "JIRA",
+      "total_jobs": 4791,
+      "avg_salary": 24.4,
+      "cities_present": 14
+    },
+    {
+      "skill": "Kubernetes",
+      "total_jobs": 4647,
+      "avg_salary": 37.9,
+      "cities_present": 14
+    },
+    {
+      "skill": "Pandas",
+      "total_jobs": 4616,
+      "avg_salary": 23.6,
+      "cities_present": 14
+    },
+    {
+      "skill": "Statistics",
+      "total_jobs": 4541,
+      "avg_salary": 23.6,
+      "cities_present": 14
+    },
+    {
+      "skill": "Git",
+      "total_jobs": 4366,
+      "avg_salary": 24.9,
+      "cities_present": 14
+    },
+    {
+      "skill": "C++",
+      "total_jobs": 4352,
+      "avg_salary": 24.9,
+      "cities_present": 14
+    },
+    {
+      "skill": "TensorFlow",
+      "total_jobs": 4200,
+      "avg_salary": 32.3,
+      "cities_present": 14
+    },
+    {
+      "skill": "PyTorch",
+      "total_jobs": 4160,
+      "avg_salary": 32.3,
+      "cities_present": 14
+    },
+    {
+      "skill": "Deep Learning",
+      "total_jobs": 4031,
+      "avg_salary": 32.5,
+      "cities_present": 14
+    },
+    {
+      "skill": "Excel",
+      "total_jobs": 3879,
+      "avg_salary": 18.3,
+      "cities_present": 14
+    }
+  ],
+  "salary_heatmap": [
+    {
+      "role": "Backend Developer",
+      "company_tier": "Global Captive",
+      "salary": 29.8,
+      "jobs": 509
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "Indian IT Giant",
+      "salary": 16.7,
+      "jobs": 1111
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "Indian Unicorn",
+      "salary": 27.0,
+      "jobs": 711
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "Mid-size Product",
+      "salary": 23.5,
+      "jobs": 591
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "SME/Services",
+      "salary": 14.8,
+      "jobs": 738
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "Startup",
+      "salary": 21.7,
+      "jobs": 890
+    },
+    {
+      "role": "Backend Developer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 36.1,
+      "jobs": 378
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Global Captive",
+      "salary": 25.5,
+      "jobs": 239
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Indian IT Giant",
+      "salary": 14.8,
+      "jobs": 547
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Indian Unicorn",
+      "salary": 24.3,
+      "jobs": 352
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Mid-size Product",
+      "salary": 20.6,
+      "jobs": 304
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "SME/Services",
+      "salary": 13.0,
+      "jobs": 386
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Startup",
+      "salary": 18.7,
+      "jobs": 448
+    },
+    {
+      "role": "Business Analyst",
+      "company_tier": "Tier 1 MNC",
+      "salary": 30.3,
+      "jobs": 192
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Global Captive",
+      "salary": 69.6,
+      "jobs": 203
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Indian IT Giant",
+      "salary": 39.1,
+      "jobs": 423
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Indian Unicorn",
+      "salary": 64.4,
+      "jobs": 322
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Mid-size Product",
+      "salary": 55.8,
+      "jobs": 215
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "SME/Services",
+      "salary": 34.1,
+      "jobs": 317
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Startup",
+      "salary": 50.4,
+      "jobs": 365
+    },
+    {
+      "role": "Cloud Architect",
+      "company_tier": "Tier 1 MNC",
+      "salary": 81.1,
+      "jobs": 162
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Global Captive",
+      "salary": 32.2,
+      "jobs": 223
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Indian IT Giant",
+      "salary": 18.3,
+      "jobs": 414
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Indian Unicorn",
+      "salary": 30.5,
+      "jobs": 287
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Mid-size Product",
+      "salary": 26.4,
+      "jobs": 215
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "SME/Services",
+      "salary": 16.1,
+      "jobs": 322
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Startup",
+      "salary": 23.8,
+      "jobs": 369
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "company_tier": "Tier 1 MNC",
+      "salary": 38.4,
+      "jobs": 148
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Global Captive",
+      "salary": 23.0,
+      "jobs": 417
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Indian IT Giant",
+      "salary": 12.9,
+      "jobs": 857
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Indian Unicorn",
+      "salary": 21.3,
+      "jobs": 601
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Mid-size Product",
+      "salary": 18.2,
+      "jobs": 465
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "SME/Services",
+      "salary": 11.3,
+      "jobs": 543
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Startup",
+      "salary": 16.8,
+      "jobs": 702
+    },
+    {
+      "role": "Data Analyst",
+      "company_tier": "Tier 1 MNC",
+      "salary": 27.2,
+      "jobs": 332
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Global Captive",
+      "salary": 39.5,
+      "jobs": 426
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Indian IT Giant",
+      "salary": 22.5,
+      "jobs": 983
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Indian Unicorn",
+      "salary": 36.5,
+      "jobs": 669
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Mid-size Product",
+      "salary": 31.5,
+      "jobs": 544
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "SME/Services",
+      "salary": 19.6,
+      "jobs": 690
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Startup",
+      "salary": 29.2,
+      "jobs": 821
+    },
+    {
+      "role": "Data Scientist",
+      "company_tier": "Tier 1 MNC",
+      "salary": 47.7,
+      "jobs": 364
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Global Captive",
+      "salary": 37.8,
+      "jobs": 319
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Indian IT Giant",
+      "salary": 21.4,
+      "jobs": 664
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Indian Unicorn",
+      "salary": 34.8,
+      "jobs": 468
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Mid-size Product",
+      "salary": 30.3,
+      "jobs": 345
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "SME/Services",
+      "salary": 18.6,
+      "jobs": 449
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Startup",
+      "salary": 27.3,
+      "jobs": 538
+    },
+    {
+      "role": "DevOps Engineer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 44.8,
+      "jobs": 237
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Global Captive",
+      "salary": 26.1,
+      "jobs": 438
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Indian IT Giant",
+      "salary": 14.4,
+      "jobs": 839
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Indian Unicorn",
+      "salary": 24.0,
+      "jobs": 627
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Mid-size Product",
+      "salary": 20.3,
+      "jobs": 461
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "SME/Services",
+      "salary": 13.0,
+      "jobs": 596
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Startup",
+      "salary": 18.8,
+      "jobs": 739
+    },
+    {
+      "role": "Frontend Developer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 30.4,
+      "jobs": 313
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Global Captive",
+      "salary": 31.4,
+      "jobs": 444
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Indian IT Giant",
+      "salary": 17.7,
+      "jobs": 961
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Indian Unicorn",
+      "salary": 29.4,
+      "jobs": 685
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Mid-size Product",
+      "salary": 25.5,
+      "jobs": 551
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "SME/Services",
+      "salary": 15.9,
+      "jobs": 645
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Startup",
+      "salary": 23.2,
+      "jobs": 852
+    },
+    {
+      "role": "Full Stack Developer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 37.9,
+      "jobs": 347
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Global Captive",
+      "salary": 45.8,
+      "jobs": 334
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Indian IT Giant",
+      "salary": 26.3,
+      "jobs": 752
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Indian Unicorn",
+      "salary": 43.2,
+      "jobs": 559
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Mid-size Product",
+      "salary": 36.6,
+      "jobs": 401
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "SME/Services",
+      "salary": 23.3,
+      "jobs": 520
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Startup",
+      "salary": 33.5,
+      "jobs": 609
+    },
+    {
+      "role": "ML Engineer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 57.1,
+      "jobs": 259
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Global Captive",
+      "salary": 52.7,
+      "jobs": 272
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Indian IT Giant",
+      "salary": 30.8,
+      "jobs": 519
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Indian Unicorn",
+      "salary": 49.3,
+      "jobs": 389
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Mid-size Product",
+      "salary": 43.2,
+      "jobs": 305
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "SME/Services",
+      "salary": 27.2,
+      "jobs": 378
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Startup",
+      "salary": 40.4,
+      "jobs": 476
+    },
+    {
+      "role": "Product Manager",
+      "company_tier": "Tier 1 MNC",
+      "salary": 64.9,
+      "jobs": 207
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Global Captive",
+      "salary": 18.9,
+      "jobs": 282
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Indian IT Giant",
+      "salary": 10.5,
+      "jobs": 670
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Indian Unicorn",
+      "salary": 17.4,
+      "jobs": 428
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Mid-size Product",
+      "salary": 14.9,
+      "jobs": 319
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "SME/Services",
+      "salary": 9.5,
+      "jobs": 469
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Startup",
+      "salary": 13.9,
+      "jobs": 558
+    },
+    {
+      "role": "QA Engineer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 22.8,
+      "jobs": 219
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Global Captive",
+      "salary": 32.9,
+      "jobs": 712
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Indian IT Giant",
+      "salary": 18.7,
+      "jobs": 1595
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Indian Unicorn",
+      "salary": 30.2,
+      "jobs": 1094
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Mid-size Product",
+      "salary": 25.8,
+      "jobs": 866
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "SME/Services",
+      "salary": 16.3,
+      "jobs": 1090
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Startup",
+      "salary": 23.8,
+      "jobs": 1353
+    },
+    {
+      "role": "Software Engineer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 39.7,
+      "jobs": 545
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Global Captive",
+      "salary": 23.0,
+      "jobs": 248
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Indian IT Giant",
+      "salary": 13.1,
+      "jobs": 566
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Indian Unicorn",
+      "salary": 21.5,
+      "jobs": 371
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Mid-size Product",
+      "salary": 18.3,
+      "jobs": 301
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "SME/Services",
+      "salary": 11.3,
+      "jobs": 378
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Startup",
+      "salary": 16.8,
+      "jobs": 442
+    },
+    {
+      "role": "UI/UX Designer",
+      "company_tier": "Tier 1 MNC",
+      "salary": 27.6,
+      "jobs": 201
+    }
+  ],
+  "city_demand": [
+    {
+      "city": "Bengaluru",
+      "total_jobs": 11024,
+      "avg_salary": 25.7,
+      "roles_available": 14
+    },
+    {
+      "city": "Mumbai",
+      "total_jobs": 9156,
+      "avg_salary": 25.7,
+      "roles_available": 14
+    },
+    {
+      "city": "Hyderabad",
+      "total_jobs": 6952,
+      "avg_salary": 25.8,
+      "roles_available": 14
+    },
+    {
+      "city": "Delhi NCR",
+      "total_jobs": 6544,
+      "avg_salary": 25.6,
+      "roles_available": 14
+    },
+    {
+      "city": "Pune",
+      "total_jobs": 4931,
+      "avg_salary": 25.8,
+      "roles_available": 14
+    },
+    {
+      "city": "Chennai",
+      "total_jobs": 3976,
+      "avg_salary": 25.7,
+      "roles_available": 14
+    },
+    {
+      "city": "Kolkata",
+      "total_jobs": 1962,
+      "avg_salary": 25.4,
+      "roles_available": 14
+    },
+    {
+      "city": "Ahmedabad",
+      "total_jobs": 1474,
+      "avg_salary": 25.9,
+      "roles_available": 14
+    },
+    {
+      "city": "Jaipur",
+      "total_jobs": 1005,
+      "avg_salary": 25.3,
+      "roles_available": 14
+    },
+    {
+      "city": "Kochi",
+      "total_jobs": 1001,
+      "avg_salary": 26.0,
+      "roles_available": 14
+    },
+    {
+      "city": "Indore",
+      "total_jobs": 516,
+      "avg_salary": 26.0,
+      "roles_available": 14
+    },
+    {
+      "city": "Gurugram",
+      "total_jobs": 487,
+      "avg_salary": 24.9,
+      "roles_available": 14
+    },
+    {
+      "city": "Noida",
+      "total_jobs": 487,
+      "avg_salary": 25.2,
+      "roles_available": 14
+    },
+    {
+      "city": "Chandigarh",
+      "total_jobs": 485,
+      "avg_salary": 24.8,
+      "roles_available": 14
+    }
+  ],
+  "role_distribution": [
+    {
+      "role": "Software Engineer",
+      "count": 7255,
+      "avg_salary": 24.8
+    },
+    {
+      "role": "Backend Developer",
+      "count": 4928,
+      "avg_salary": 22.5
+    },
+    {
+      "role": "Data Scientist",
+      "count": 4497,
+      "avg_salary": 30.1
+    },
+    {
+      "role": "Full Stack Developer",
+      "count": 4485,
+      "avg_salary": 24.2
+    },
+    {
+      "role": "Frontend Developer",
+      "count": 4013,
+      "avg_salary": 19.7
+    },
+    {
+      "role": "Data Analyst",
+      "count": 3917,
+      "avg_salary": 17.6
+    },
+    {
+      "role": "ML Engineer",
+      "count": 3434,
+      "avg_salary": 35.3
+    },
+    {
+      "role": "DevOps Engineer",
+      "count": 3020,
+      "avg_salary": 28.7
+    },
+    {
+      "role": "QA Engineer",
+      "count": 2945,
+      "avg_salary": 14.2
+    },
+    {
+      "role": "Product Manager",
+      "count": 2546,
+      "avg_salary": 41.5
+    },
+    {
+      "role": "UI/UX Designer",
+      "count": 2507,
+      "avg_salary": 17.5
+    },
+    {
+      "role": "Business Analyst",
+      "count": 2468,
+      "avg_salary": 19.5
+    },
+    {
+      "role": "Cloud Architect",
+      "count": 2007,
+      "avg_salary": 52.7
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "count": 1978,
+      "avg_salary": 24.7
+    }
+  ],
+  "work_mode": [
+    {
+      "work_mode": "Hybrid",
+      "count": 22463,
+      "avg_salary": 25.7
+    },
+    {
+      "work_mode": "On-site",
+      "count": 15043,
+      "avg_salary": 25.7
+    },
+    {
+      "work_mode": "Remote",
+      "count": 12494,
+      "avg_salary": 25.7
+    }
+  ],
+  "salary_distribution": [
+    {
+      "range": "\u20b90-10L",
+      "count": 1117,
+      "lo": 0,
+      "hi": 10
+    },
+    {
+      "range": "\u20b910-20L",
+      "count": 18198,
+      "lo": 10,
+      "hi": 20
+    },
+    {
+      "range": "\u20b920-30L",
+      "count": 16900,
+      "lo": 20,
+      "hi": 30
+    },
+    {
+      "range": "\u20b930-40L",
+      "count": 7983,
+      "lo": 30,
+      "hi": 40
+    },
+    {
+      "range": "\u20b940-60L",
+      "count": 4659,
+      "lo": 40,
+      "hi": 60
+    },
+    {
+      "range": "\u20b960-100L",
+      "count": 1112,
+      "lo": 60,
+      "hi": 100
+    },
+    {
+      "range": "\u20b9100L+",
+      "count": 31,
+      "lo": 100,
+      "hi": 999
+    }
+  ],
+  "exp_salary": [
+    {
+      "experience_label": "Fresher",
+      "avg_salary": 20.4,
+      "job_count": 7519,
+      "avg_exp": 0.0
+    },
+    {
+      "experience_label": "Junior",
+      "avg_salary": 22.0,
+      "job_count": 14017,
+      "avg_exp": 1.0
+    },
+    {
+      "experience_label": "Mid-level",
+      "avg_salary": 25.3,
+      "job_count": 14959,
+      "avg_exp": 3.0
+    },
+    {
+      "experience_label": "Senior",
+      "avg_salary": 30.2,
+      "job_count": 9010,
+      "avg_exp": 6.0
+    },
+    {
+      "experience_label": "Lead/Principal",
+      "avg_salary": 36.6,
+      "job_count": 3502,
+      "avg_exp": 10.0
+    },
+    {
+      "experience_label": "Director/VP",
+      "avg_salary": 44.4,
+      "job_count": 993,
+      "avg_exp": 15.0
+    }
+  ],
+  "posting_trend": [
+    {
+      "month": "2026-03",
+      "jobs_posted": 16922,
+      "avg_salary": 25.8
+    },
+    {
+      "month": "2026-04",
+      "jobs_posted": 16437,
+      "avg_salary": 25.6
+    },
+    {
+      "month": "2026-05",
+      "jobs_posted": 16641,
+      "avg_salary": 25.7
+    }
+  ],
+  "city_top_skills": {
+    "Ahmedabad": [
+      {
+        "skill": "Python",
+        "count": 653,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "SQL",
+        "count": 568,
+        "avg_salary": 23.7
+      },
+      {
+        "skill": "Docker",
+        "count": 428,
+        "avg_salary": 28.5
+      },
+      {
+        "skill": "REST APIs",
+        "count": 289,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Agile",
+        "count": 275,
+        "avg_salary": 25.3
+      },
+      {
+        "skill": "AWS",
+        "count": 224,
+        "avg_salary": 33.7
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 202,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "Java",
+        "count": 186,
+        "avg_salary": 24.3
+      }
+    ],
+    "Bengaluru": [
+      {
+        "skill": "Python",
+        "count": 4803,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "SQL",
+        "count": 4181,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Docker",
+        "count": 3057,
+        "avg_salary": 28.5
+      },
+      {
+        "skill": "REST APIs",
+        "count": 2108,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Agile",
+        "count": 2005,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "AWS",
+        "count": 1658,
+        "avg_salary": 32.7
+      },
+      {
+        "skill": "Java",
+        "count": 1453,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 1438,
+        "avg_salary": 24.0
+      }
+    ],
+    "Chandigarh": [
+      {
+        "skill": "Python",
+        "count": 218,
+        "avg_salary": 23.4
+      },
+      {
+        "skill": "SQL",
+        "count": 197,
+        "avg_salary": 23.8
+      },
+      {
+        "skill": "Docker",
+        "count": 144,
+        "avg_salary": 27.5
+      },
+      {
+        "skill": "Agile",
+        "count": 92,
+        "avg_salary": 25.0
+      },
+      {
+        "skill": "REST APIs",
+        "count": 88,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 80,
+        "avg_salary": 22.8
+      },
+      {
+        "skill": "Java",
+        "count": 73,
+        "avg_salary": 23.7
+      },
+      {
+        "skill": "AWS",
+        "count": 55,
+        "avg_salary": 30.5
+      }
+    ],
+    "Chennai": [
+      {
+        "skill": "Python",
+        "count": 1732,
+        "avg_salary": 24.5
+      },
+      {
+        "skill": "SQL",
+        "count": 1456,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "Docker",
+        "count": 1109,
+        "avg_salary": 28.6
+      },
+      {
+        "skill": "REST APIs",
+        "count": 757,
+        "avg_salary": 23.6
+      },
+      {
+        "skill": "Agile",
+        "count": 716,
+        "avg_salary": 24.5
+      },
+      {
+        "skill": "AWS",
+        "count": 575,
+        "avg_salary": 32.6
+      },
+      {
+        "skill": "Java",
+        "count": 561,
+        "avg_salary": 23.8
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 535,
+        "avg_salary": 23.5
+      }
+    ],
+    "Delhi NCR": [
+      {
+        "skill": "Python",
+        "count": 2941,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "SQL",
+        "count": 2479,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Docker",
+        "count": 1878,
+        "avg_salary": 28.3
+      },
+      {
+        "skill": "REST APIs",
+        "count": 1234,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Agile",
+        "count": 1210,
+        "avg_salary": 24.3
+      },
+      {
+        "skill": "AWS",
+        "count": 955,
+        "avg_salary": 33.3
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 922,
+        "avg_salary": 23.6
+      },
+      {
+        "skill": "Java",
+        "count": 915,
+        "avg_salary": 23.7
+      }
+    ],
+    "Gurugram": [
+      {
+        "skill": "Python",
+        "count": 202,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "SQL",
+        "count": 176,
+        "avg_salary": 23.1
+      },
+      {
+        "skill": "Docker",
+        "count": 133,
+        "avg_salary": 27.4
+      },
+      {
+        "skill": "Agile",
+        "count": 90,
+        "avg_salary": 22.6
+      },
+      {
+        "skill": "REST APIs",
+        "count": 76,
+        "avg_salary": 25.5
+      },
+      {
+        "skill": "AWS",
+        "count": 67,
+        "avg_salary": 32.7
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 60,
+        "avg_salary": 22.2
+      },
+      {
+        "skill": "JIRA",
+        "count": 52,
+        "avg_salary": 20.3
+      }
+    ],
+    "Hyderabad": [
+      {
+        "skill": "Python",
+        "count": 3114,
+        "avg_salary": 24.4
+      },
+      {
+        "skill": "SQL",
+        "count": 2670,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "Docker",
+        "count": 2013,
+        "avg_salary": 28.1
+      },
+      {
+        "skill": "REST APIs",
+        "count": 1319,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Agile",
+        "count": 1274,
+        "avg_salary": 24.5
+      },
+      {
+        "skill": "AWS",
+        "count": 1038,
+        "avg_salary": 31.7
+      },
+      {
+        "skill": "Java",
+        "count": 934,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 927,
+        "avg_salary": 24.2
+      }
+    ],
+    "Indore": [
+      {
+        "skill": "Python",
+        "count": 201,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "SQL",
+        "count": 191,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Docker",
+        "count": 139,
+        "avg_salary": 27.8
+      },
+      {
+        "skill": "Agile",
+        "count": 107,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "REST APIs",
+        "count": 95,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Microservices",
+        "count": 76,
+        "avg_salary": 35.1
+      },
+      {
+        "skill": "Figma",
+        "count": 68,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "TypeScript",
+        "count": 67,
+        "avg_salary": 22.8
+      }
+    ],
+    "Jaipur": [
+      {
+        "skill": "Python",
+        "count": 445,
+        "avg_salary": 23.7
+      },
+      {
+        "skill": "SQL",
+        "count": 384,
+        "avg_salary": 23.6
+      },
+      {
+        "skill": "Docker",
+        "count": 290,
+        "avg_salary": 29.5
+      },
+      {
+        "skill": "REST APIs",
+        "count": 192,
+        "avg_salary": 24.2
+      },
+      {
+        "skill": "Agile",
+        "count": 182,
+        "avg_salary": 23.5
+      },
+      {
+        "skill": "AWS",
+        "count": 161,
+        "avg_salary": 33.6
+      },
+      {
+        "skill": "Java",
+        "count": 148,
+        "avg_salary": 25.0
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 132,
+        "avg_salary": 23.3
+      }
+    ],
+    "Kochi": [
+      {
+        "skill": "Python",
+        "count": 450,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "SQL",
+        "count": 358,
+        "avg_salary": 24.3
+      },
+      {
+        "skill": "Docker",
+        "count": 276,
+        "avg_salary": 28.4
+      },
+      {
+        "skill": "REST APIs",
+        "count": 195,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "AWS",
+        "count": 180,
+        "avg_salary": 32.5
+      },
+      {
+        "skill": "Agile",
+        "count": 159,
+        "avg_salary": 24.7
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 126,
+        "avg_salary": 23.3
+      },
+      {
+        "skill": "Java",
+        "count": 119,
+        "avg_salary": 24.2
+      }
+    ],
+    "Kolkata": [
+      {
+        "skill": "Python",
+        "count": 871,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "SQL",
+        "count": 729,
+        "avg_salary": 23.7
+      },
+      {
+        "skill": "Docker",
+        "count": 586,
+        "avg_salary": 28.2
+      },
+      {
+        "skill": "REST APIs",
+        "count": 395,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Agile",
+        "count": 366,
+        "avg_salary": 24.9
+      },
+      {
+        "skill": "AWS",
+        "count": 305,
+        "avg_salary": 30.1
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 289,
+        "avg_salary": 24.4
+      },
+      {
+        "skill": "Java",
+        "count": 273,
+        "avg_salary": 23.4
+      }
+    ],
+    "Mumbai": [
+      {
+        "skill": "Python",
+        "count": 4098,
+        "avg_salary": 24.3
+      },
+      {
+        "skill": "SQL",
+        "count": 3459,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "Docker",
+        "count": 2636,
+        "avg_salary": 28.6
+      },
+      {
+        "skill": "REST APIs",
+        "count": 1746,
+        "avg_salary": 24.4
+      },
+      {
+        "skill": "Agile",
+        "count": 1686,
+        "avg_salary": 25.1
+      },
+      {
+        "skill": "AWS",
+        "count": 1348,
+        "avg_salary": 32.8
+      },
+      {
+        "skill": "Java",
+        "count": 1228,
+        "avg_salary": 24.6
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 1216,
+        "avg_salary": 24.3
+      }
+    ],
+    "Noida": [
+      {
+        "skill": "Python",
+        "count": 212,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "SQL",
+        "count": 205,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Docker",
+        "count": 126,
+        "avg_salary": 28.1
+      },
+      {
+        "skill": "Agile",
+        "count": 104,
+        "avg_salary": 25.1
+      },
+      {
+        "skill": "REST APIs",
+        "count": 84,
+        "avg_salary": 24.3
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 67,
+        "avg_salary": 23.2
+      },
+      {
+        "skill": "Java",
+        "count": 67,
+        "avg_salary": 23.0
+      },
+      {
+        "skill": "AWS",
+        "count": 61,
+        "avg_salary": 35.0
+      }
+    ],
+    "Pune": [
+      {
+        "skill": "Python",
+        "count": 2236,
+        "avg_salary": 24.0
+      },
+      {
+        "skill": "SQL",
+        "count": 1851,
+        "avg_salary": 24.1
+      },
+      {
+        "skill": "Docker",
+        "count": 1437,
+        "avg_salary": 28.3
+      },
+      {
+        "skill": "REST APIs",
+        "count": 965,
+        "avg_salary": 23.6
+      },
+      {
+        "skill": "Agile",
+        "count": 942,
+        "avg_salary": 25.0
+      },
+      {
+        "skill": "AWS",
+        "count": 735,
+        "avg_salary": 32.1
+      },
+      {
+        "skill": "Java",
+        "count": 708,
+        "avg_salary": 23.9
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 682,
+        "avg_salary": 24.0
+      }
+    ]
+  },
+  "tier_salary": [
+    {
+      "company_tier": "Tier 1 MNC",
+      "avg_salary": 40.6,
+      "min_salary": 6.5,
+      "max_salary": 223.7,
+      "job_count": 3904
+    },
+    {
+      "company_tier": "Global Captive",
+      "avg_salary": 33.7,
+      "min_salary": 5.4,
+      "max_salary": 180.3,
+      "job_count": 5066
+    },
+    {
+      "company_tier": "Indian Unicorn",
+      "avg_salary": 31.4,
+      "min_salary": 5.0,
+      "max_salary": 173.1,
+      "job_count": 7563
+    },
+    {
+      "company_tier": "Mid-size Product",
+      "avg_salary": 26.8,
+      "min_salary": 4.3,
+      "max_salary": 142.9,
+      "job_count": 5883
+    },
+    {
+      "company_tier": "Startup",
+      "avg_salary": 24.7,
+      "min_salary": 4.0,
+      "max_salary": 136.9,
+      "job_count": 9162
+    },
+    {
+      "company_tier": "Indian IT Giant",
+      "avg_salary": 19.0,
+      "min_salary": 3.1,
+      "max_salary": 106.7,
+      "job_count": 10901
+    },
+    {
+      "company_tier": "SME/Services",
+      "avg_salary": 16.9,
+      "min_salary": 2.7,
+      "max_salary": 94.2,
+      "job_count": 7521
+    }
+  ],
+  "skill_cooccurrence": [
+    {
+      "skill1": "Python",
+      "skill2": "SQL",
+      "co_count": 9803
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "Python",
+      "co_count": 7205
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "REST APIs",
+      "co_count": 5476
+    },
+    {
+      "skill1": "Agile",
+      "skill2": "SQL",
+      "co_count": 5466
+    },
+    {
+      "skill1": "Python",
+      "skill2": "REST APIs",
+      "co_count": 5452
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "SQL",
+      "co_count": 5444
+    },
+    {
+      "skill1": "REST APIs",
+      "skill2": "SQL",
+      "co_count": 5387
+    },
+    {
+      "skill1": "Agile",
+      "skill2": "Python",
+      "co_count": 4567
+    },
+    {
+      "skill1": "AWS",
+      "skill2": "Docker",
+      "co_count": 4236
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "Java",
+      "co_count": 3778
+    },
+    {
+      "skill1": "Java",
+      "skill2": "Python",
+      "co_count": 3767
+    },
+    {
+      "skill1": "REST APIs",
+      "skill2": "Spring Boot",
+      "co_count": 3763
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "Spring Boot",
+      "co_count": 3759
+    },
+    {
+      "skill1": "Java",
+      "skill2": "SQL",
+      "co_count": 3756
+    },
+    {
+      "skill1": "Python",
+      "skill2": "Spring Boot",
+      "co_count": 3752
+    },
+    {
+      "skill1": "Java",
+      "skill2": "Spring Boot",
+      "co_count": 3743
+    },
+    {
+      "skill1": "SQL",
+      "skill2": "Spring Boot",
+      "co_count": 3716
+    },
+    {
+      "skill1": "Java",
+      "skill2": "REST APIs",
+      "co_count": 3704
+    },
+    {
+      "skill1": "AWS",
+      "skill2": "Python",
+      "co_count": 3493
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "Microservices",
+      "co_count": 3387
+    },
+    {
+      "skill1": "JavaScript",
+      "skill2": "TypeScript",
+      "co_count": 3106
+    },
+    {
+      "skill1": "React",
+      "skill2": "TypeScript",
+      "co_count": 3094
+    },
+    {
+      "skill1": "JavaScript",
+      "skill2": "React",
+      "co_count": 3079
+    },
+    {
+      "skill1": "Agile",
+      "skill2": "JIRA",
+      "co_count": 2873
+    },
+    {
+      "skill1": "Node.js",
+      "skill2": "Python",
+      "co_count": 2822
+    },
+    {
+      "skill1": "Node.js",
+      "skill2": "REST APIs",
+      "co_count": 2795
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "MongoDB",
+      "co_count": 2786
+    },
+    {
+      "skill1": "Node.js",
+      "skill2": "SQL",
+      "co_count": 2782
+    },
+    {
+      "skill1": "Docker",
+      "skill2": "Node.js",
+      "co_count": 2774
+    },
+    {
+      "skill1": "JIRA",
+      "skill2": "SQL",
+      "co_count": 2771
+    }
+  ]
+}
